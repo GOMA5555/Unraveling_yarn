@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>毛糸ほどき</title>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>毛糸ほどき</h1>
+  <span id="info" aria-live="polite"></span>
+  <button id="sound">音:オン</button>
+  <button id="again">最初から</button>
+  <button id="list">ステージ一覧</button>
+</header>
+<main>
+  <canvas id="c" aria-label="丸い玉をドラッグして毛糸をほどく"></canvas>
+  <div id="done" hidden><p>するっと、ほどけました</p><button id="next">次の毛糸へ</button></div>
+  <nav id="stages" aria-label="ステージ一覧"></nav>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
